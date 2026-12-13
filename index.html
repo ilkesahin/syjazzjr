@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jazz JR — 80 ft Hybrid Motorsailer for Charter</title>
+<meta name="description" content="Jazz JR is an 80 ft hybrid motorsailer built in 2026, available for crewed charter in Turkish and Greek waters. Six guests in three ensuite cabins.">
+<meta property="og:title" content="Jazz JR — 80 ft Hybrid Motorsailer">
+<meta property="og:description" content="Crewed charter in Turkish and Greek waters. Six guests, three ensuite cabins.">
+<meta property="og:image" content="https://syjazzjr.com/img/hero.jpg">
+<meta property="og:url" content="https://syjazzjr.com/">
+<meta name="theme-color" content="#1B2430">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F4EFE6;--ink:#1B2430;--red:#A3231C;--mute:#5A6270;--line:#CFC6B6;--body:#2E3644;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6}
+img{display:block;max-width:100%}
+a{color:var(--red)}a:hover{color:var(--ink)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin:0 0 10px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,5vw,52px);margin-bottom:28px}
+h3{font-size:26px}
+p{text-wrap:pretty}
+section{padding:88px 0}
+section+section{border-top:1px solid var(--line)}
+
+/* header */
+.top{position:absolute;top:0;left:0;right:0;z-index:5}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:18px;padding-bottom:18px}
+.brand{font-family:var(--serif);font-weight:600;font-size:26px;letter-spacing:.08em;color:#fff;text-decoration:none;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+.brand:hover{color:#fff}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+.top nav a{color:#fff;text-decoration:none;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.45);padding:10px 0}
+.top nav a:hover{text-decoration:underline}
+
+/* hero */
+.hero{position:relative;padding:0;border:0}
+.hero img{width:100%;height:min(78vh,720px);object-fit:cover}
+.hero-text{text-align:center;padding:48px 24px 64px}
+.hero-text h1{font-size:clamp(56px,10vw,104px);letter-spacing:.08em}
+.rule{width:56px;height:1px;background:var(--red);margin:18px auto}
+.hero-text .sub{font-size:14px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--mute);margin:0}
+.hero-text .tag{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(20px,2.4vw,26px);margin:16px 0 0}
+
+/* overview */
+.ov{display:flex;flex-wrap:wrap;gap:48px}
+.ov-text{flex:999 1 420px;min-width:0}
+.ov-text .lead{font-size:20px;font-weight:500;line-height:1.5;margin-top:0}
+.ov-text p{color:var(--body)}
+.ov-side{flex:1 1 300px;min-width:0}
+.ov-side ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.ov-side li{padding:12px 0;border-bottom:1px solid var(--line);font-weight:500;font-size:16px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin-top:48px}
+.facts div{padding:16px 0;display:flex;flex-direction:column;gap:4px}
+.facts span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.facts b{font-family:var(--serif);font-size:30px;font-weight:600}
+
+/* gallery */
+.gal-block{margin-top:56px}
+.gal-block:first-of-type{margin-top:0}
+.gal-block h3{margin-bottom:16px}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:640px){.grid.two{grid-template-columns:1fr}}
+.ph{display:block;padding:0;border:0;background:#ddd;cursor:zoom-in;aspect-ratio:3/2;overflow:hidden;width:100%}
+.ph.tall{aspect-ratio:auto;grid-row:span 2}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.ph:hover img{transform:scale(1.03)}
+.ph:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (max-width:640px){.ph.tall{grid-row:auto;aspect-ratio:3/2}}
+
+/* lightbox */
+dialog.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh}
+dialog.lb::backdrop{background:rgba(15,20,28,.94)}
+.lb-inner{width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:56px 64px}
+.lb-inner img{max-width:100%;max-height:100%;object-fit:contain}
+.lb button{position:absolute;background:rgba(255,255,255,.1);color:#fff;border:0;width:48px;height:48px;border-radius:24px;font-size:26px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.lb button:hover{background:rgba(255,255,255,.22)}
+.lb .x{top:16px;right:16px}.lb .pv{left:12px;top:50%;margin-top:-24px}.lb .nx{right:12px;top:50%;margin-top:-24px}
+@media (max-width:640px){.lb-inner{padding:64px 8px}}
+
+/* design */
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:36px}
+.pillar{border-top:2px solid var(--red);padding-top:18px}
+.pillar .n{font-family:var(--serif);font-size:44px;font-weight:600;color:var(--red);line-height:1}
+.pillar h3{margin:10px 0 12px}
+.pillar ul,.interior ul{margin:0;padding-left:18px;color:var(--body);font-size:16px;line-height:1.5}
+.pillar li,.interior li{margin-bottom:6px}
+.interior{margin-top:48px;border-top:1px solid var(--line);padding-top:24px;display:flex;flex-wrap:wrap;gap:16px 48px}
+.interior h3{flex:0 0 240px;display:flex;align-items:baseline;gap:14px}
+.interior h3 span{font-size:44px;color:var(--red)}
+.interior ul{flex:999 1 400px}
+
+/* film */
+.film{background:var(--ink);color:var(--cream)}
+.film .eyebrow{color:#E9B9A9}
+.video{position:relative;aspect-ratio:16/9;max-width:960px;background:#000}
+.video button{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#000}
+.video button img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.video .play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:42px;background:rgba(27,36,48,.75);display:flex;align-items:center;justify-content:center}
+.video button:hover .play{background:var(--red)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.film small{display:block;margin-top:14px;color:#C9CFD8;font-size:14px}
+.film small a{color:#E9B9A9}
+
+/* spec */
+.spec{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px 64px}
+.spec h4{margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+.spec dl{margin:0;border-top:1px solid var(--ink)}
+.spec dl div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px}
+.spec dt{color:var(--mute)}.spec dd{margin:0;font-weight:500;text-align:right}
+.region{position:relative;margin-top:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:32px 64px;min-height:260px}
+.region>div{border-top:1px solid var(--ink);padding-top:16px;position:relative;z-index:1}
+.region h4{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+.taka{font-size:22px;font-weight:600;letter-spacing:.3em;color:var(--ink);text-decoration:none}
+.waters{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+.waters b{font-family:var(--serif);font-size:30px;font-weight:600}
+.region .map{position:absolute;right:0;bottom:-40px;width:min(520px,60%);z-index:0;pointer-events:none}
+
+/* charter */
+.charter{display:flex;flex-wrap:wrap;gap:48px}
+.charter>div{flex:1 1 420px;min-width:0}
+.toy{border-bottom:1px solid var(--line);padding:16px 0}
+.toy:first-of-type{border-top:1px solid var(--ink)}
+.toy p{margin:6px 0 0;color:var(--body)}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th{text-align:left;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:10px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+td{padding:12px 0;border-bottom:1px solid var(--line)}
+td:first-child{font-weight:500}
+.note{font-size:14px;color:var(--mute);margin-top:10px}
+
+/* contact */
+.contact{background:var(--ink);color:var(--cream);text-align:center}
+.contact .eyebrow{color:#E9B9A9}
+.contact h2{margin-bottom:16px}
+.contact p{margin:6px 0;font-size:18px}
+.contact a{color:var(--cream)}
+footer{padding:28px 0;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+footer b{color:var(--red)}
+</style>
+</head>
+<body>
+
+<header class="top">
+<div class="wrap">
+<a class="brand" href="#">JAZZ JR</a>
+<nav aria-label="Sections">
+<a href="#overview">Overview</a>
+<a href="#gallery">Gallery</a>
+<a href="#film">Film</a>
+<a href="#specification">Specification</a>
+<a href="#charter">Charter</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero">
+<img src="img/hero.jpg" srcset="img/hero-sm.jpg 900w, img/hero.jpg 1800w" sizes="100vw" alt="Jazz JR under sail off the Turkish coast">
+<div class="hero-text">
+<h1>JAZZ JR</h1>
+<div class="rule"></div>
+<p class="sub">80 ft Hybrid Motorsailer · 2026</p>
+<p class="tag">Cruising economically, even at 10 knots, with a fuel consumption of 30 litres per hour.</p>
+</div>
+</section>
+
+<section id="overview">
+<div class="wrap">
+<p class="eyebrow">Jazz JR</p>
+<h2>Overview.</h2>
+<div class="ov">
+<div class="ov-text">
+<p class="lead">An 80-foot motorsailer launched in July 2026, Jazz JR pairs the grace of a classic sailing yacht with the quiet efficiency of hybrid propulsion.</p>
+<p>Her cold-moulded hull, built with epoxy resin, is about as green as a yacht can be, with a very low carbon footprint. Solar and wind power and a single 250 HP diesel with hybrid electric drive keep her cruising economically, at around 30 litres per hour.</p>
+<p>Inside, a contemporary interior is planned for easy circulation and for comfortable dining and lounging for six guests. The main salon opens flush onto the aft cockpit, the windows open fully, and the joinery is hand-rubbed, beeswax-finished mahogany with Botticino marble and laid teak.</p>
+</div>
+<div class="ov-side">
+<h3 style="margin-bottom:12px">Key features</h3>
+<ul>
+<li>Hybrid propulsion: 250 HP Cummins diesel + 25 kW electric motor</li>
+<li>Solar and sail power, with a large battery bank for quiet nights at anchor without the need for generator power</li>
+<li>All three sails on furlers for effortless sailing</li>
+<li>Sleipner stabilisers, at anchor and underway</li>
+<li>Three ensuite guest cabins for six guests, plus a day head</li>
+<li>Two mahogany Acorn 15’ rowing and sailing dinghies, and a 50 HP tender</li>
+</ul>
+</div>
+</div>
+<div class="facts">
+<div><span>Guests</span><b>6</b></div>
+<div><span>Guest cabins</span><b>3</b></div>
+<div><span>Crew</span><b>3</b></div>
+<div><span>Charter season</span><b>April – October</b></div>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="wrap">
+<p class="eyebrow">Gallery</p>
+<h2>On board.</h2>
+
+<div class="gal-block">
+<h3>Exterior</h3>
+<div class="grid">
+<button class="ph" type="button" data-full="img/ext-aerial.jpg"><img loading="lazy" src="img/ext-aerial-sm.jpg" alt="Jazz JR from the air"></button>
+<button class="ph tall" type="button" data-full="img/ext-aerial-2.jpg"><img loading="lazy" src="img/ext-aerial-2-sm.jpg" alt="Jazz JR at anchor, seen from above"></button>
+<button class="ph" type="button" data-full="img/ext-underway.jpg"><img loading="lazy" src="img/ext-underway-sm.jpg" alt="Jazz JR under way"></button>
+<button class="ph" type="button" data-full="img/ext-anchor.jpg"><img loading="lazy" src="img/ext-anchor-sm.jpg" alt="Jazz JR at anchor in a quiet bay"></button>
+<button class="ph" type="button" data-full="img/bow.jpg"><img loading="lazy" src="img/bow-sm.jpg" alt="Bow and sails of Jazz JR"></button>
+</div>
+</div>
+
+<div class="gal-block">
+<h3>Aft deck</h3>
+<div class="grid two">
+<button class="ph" type="button" data-full="img/aft-dining.jpg"><img loading="lazy" src="img/aft-dining-sm.jpg" alt="Aft deck dining table"></button>
+<button class="ph" type="button" data-full="img/aft-above.jpg"><img loading="lazy" src="img/aft-above-sm.jpg" alt="Aft deck seen from above"></button>
+<button class="ph" type="button" data-full="img/aft-deck.jpg"><img loading="lazy" src="img/aft-deck-sm.jpg" alt="Aft deck opening onto the salon"></button>
+<button class="ph" type="button" data-full="img/aft-table.jpg"><img loading="lazy" src="img/aft-table-sm.jpg" alt="Table setting on the aft deck"></button>
+</div>
+</div>
+
+<div class="gal-block">
+<h3>Salon</h3>
+<div class="grid two">
+<button class="ph" type="button" data-full="img/salon.jpg"><img loading="lazy" src="img/salon-sm.jpg" alt="Main salon"></button>
+<button class="ph" type="button" data-full="img/salon-lamp.jpg"><img loading="lazy" src="img/salon-lamp-sm.jpg" alt="Salon detail"></button>
+</div>
+</div>
+
+<div class="gal-block">
+<h3>Pilothouse, galley &amp; day head</h3>
+<div class="grid">
+<button class="ph" type="button" data-full="img/pilothouse.jpg"><img loading="lazy" src="img/pilothouse-sm.jpg" alt="Pilothouse"></button>
+<button class="ph" type="button" data-full="img/helm.jpg"><img loading="lazy" src="img/helm-sm.jpg" alt="Helm"></button>
+<button class="ph tall" type="button" data-full="img/corridor.jpg"><img loading="lazy" src="img/corridor-sm.jpg" alt="Corridor to the guest cabins"></button>
+<button class="ph" type="button" data-full="img/galley.jpg"><img loading="lazy" src="img/galley-sm.jpg" alt="Galley"></button>
+<button class="ph" type="button" data-full="img/dayhead.jpg"><img loading="lazy" src="img/dayhead-sm.jpg" alt="Main deck day head"></button>
+</div>
+</div>
+
+<div class="gal-block">
+<h3>Guest cabins</h3>
+<p style="margin:-6px 0 16px;color:var(--body)">Each of the three guest cabins has its own en suite, finished in mahogany and Botticino marble.</p>
+<div class="grid two">
+<button class="ph" type="button" data-full="img/fwd-cabin.jpg"><img loading="lazy" src="img/fwd-cabin-sm.jpg" alt="Forward guest cabin"></button>
+<button class="ph" type="button" data-full="img/fwd-ensuite.jpg"><img loading="lazy" src="img/fwd-ensuite-sm.jpg" alt="Forward guest cabin en suite"></button>
+<button class="ph" type="button" data-full="img/port-cabin.jpg"><img loading="lazy" src="img/port-cabin-sm.jpg" alt="Port guest cabin"></button>
+<button class="ph" type="button" data-full="img/port-ensuite.jpg"><img loading="lazy" src="img/port-ensuite-sm.jpg" alt="Port guest cabin en suite"></button>
+<button class="ph" type="button" data-full="img/stbd-cabin.jpg"><img loading="lazy" src="img/stbd-cabin-sm.jpg" alt="Starboard guest cabin"></button>
+<button class="ph" type="button" data-full="img/stbd-ensuite.jpg"><img loading="lazy" src="img/stbd-ensuite-sm.jpg" alt="Starboard guest cabin en suite"></button>
+</div>
+</div>
+
+<div class="gal-block">
+<h3>On deck</h3>
+<div class="grid">
+<button class="ph" type="button" data-full="img/deck-bow.jpg"><img loading="lazy" src="img/deck-bow-sm.jpg" alt="Foredeck from above"></button>
+<button class="ph tall" type="button" data-full="img/deck-side.jpg"><img loading="lazy" src="img/deck-side-sm.jpg" alt="Side deck"></button>
+<button class="ph" type="button" data-full="img/deck-foredeck.jpg"><img loading="lazy" src="img/deck-foredeck-sm.jpg" alt="Starboard foredeck"></button>
+</div>
+</div>
+</div>
+</section>
+
+<section id="design">
+<div class="wrap">
+<p class="eyebrow">Jazz JR</p>
+<h2>Design philosophy.</h2>
+<div class="pillars">
+<div class="pillar"><div class="n">01</div><h3>Sustainability</h3><ul><li>A cold-moulded hull built with epoxy resin: as green as a yacht can be, with a very low carbon footprint</li></ul></div>
+<div class="pillar"><div class="n">02</div><h3>Energy efficiency</h3><ul><li>Solar and wind power</li><li>250 HP diesel hybrid drive</li><li>Consumption: 30 litres per hour @ 10 knots</li><li>16 litres per hour @ 8 knots</li></ul></div>
+<div class="pillar"><div class="n">03</div><h3>Comfort</h3><ul><li>A main salon flush with the aft cockpit</li><li>Fully opening windows</li><li>Stabilisers at anchor and underway</li><li>Excellent soundproofing and a large battery bank for silent nights</li><li>Main deck day head</li></ul></div>
+<div class="pillar"><div class="n">04</div><h3>Effortless sailing</h3><ul><li>All three sails on furlers</li><li>Able to work in tandem with the hybrid electric drive</li><li>Low-speed propulsion as a back-up</li></ul></div>
+</div>
+<div class="interior">
+<h3><span>05</span>Interior</h3>
+<ul><li>A contemporary interior designed for ease of circulation, comfortable dining and lounging for six guests</li><li>Joinery is hand-rubbed, beeswax-finished mahogany, with Botticino marble and laid teak</li></ul>
+</div>
+</div>
+</section>
+
+<section id="film" class="film">
+<div class="wrap">
+<p class="eyebrow">Film</p>
+<h2>See her sail.</h2>
+<div class="video" id="video">
+<button type="button" aria-label="Play the Jazz JR film">
+<img loading="lazy" src="img/hero-sm.jpg" alt="">
+<span class="play"><svg width="30" height="32" viewBox="0 0 20 22" aria-hidden="true"><path d="M3 2 L18 11 L3 20 Z" fill="#FFFFFF"/></svg></span>
+</button>
+</div>
+<small>Also on YouTube: <a href="https://youtu.be/RvvAQzhzqxM">youtu.be/RvvAQzhzqxM</a></small>
+</div>
+</section>
+
+<section id="specification">
+<div class="wrap">
+<p class="eyebrow">Jazz JR</p>
+<h2>Specification.</h2>
+<div class="spec">
+<div>
+<h4>General &amp; dimensions</h4>
+<dl>
+<div><dt>Length overall</dt><dd>80 ft</dd></div>
+<div><dt>Length at waterline</dt><dd>22.40 m</dd></div>
+<div><dt>Beam</dt><dd>6.00 m</dd></div>
+<div><dt>Draft</dt><dd>3.00 m</dd></div>
+<div><dt>Design displacement</dt><dd>76 t</dd></div>
+<div><dt>Built</dt><dd>July 2026</dd></div>
+<div><dt>Classification</dt><dd>CE, Category B</dd></div>
+<div><dt>Guests</dt><dd>6, in 3 guest cabins</dd></div>
+<div><dt>Crew</dt><dd>3, in 2 crew cabins</dd></div>
+</dl>
+</div>
+<div>
+<h4>Propulsion &amp; capacities</h4>
+<dl>
+<div><dt>Main engine</dt><dd>Cummins QSB6.7, 250 HP at 2,600 rpm</dd></div>
+<div><dt>Electric motor</dt><dd>Combi Inboard IPM, 25 kW at 1,450 rpm</dd></div>
+<div><dt>Maximum speed</dt><dd>11 knots</dd></div>
+<div><dt>Cruising speed</dt><dd>9 knots</dd></div>
+<div><dt>Stabilisers</dt><dd>Sleipner SPS60E</dd></div>
+<div><dt>Fresh water</dt><dd>3,000 litres</dd></div>
+<div><dt>Fuel</dt><dd>3,000 litres</dd></div>
+<div><dt>Grey water</dt><dd>1,200 litres</dd></div>
+<div><dt>Black water</dt><dd>1,000 litres</dd></div>
+</dl>
+</div>
+</div>
+<div class="region">
+<div>
+<h4>Designed by</h4>
+<a class="taka" href="https://takayachtdesign.com/en">TAKA YACHT DESIGN</a>
+</div>
+<div>
+<h4>Charter region</h4>
+<div class="waters">
+<b>Turkish and Greek waters</b>
+<svg width="36" height="24" viewBox="0 0 36 24" role="img" aria-label="Flag of Türkiye"><rect width="36" height="24" fill="#E30A17"/><circle cx="12" cy="12" r="6" fill="#FFFFFF"/><circle cx="13.5" cy="12" r="4.8" fill="#E30A17"/><polygon points="20.30,12.00 22.37,11.33 22.37,9.15 23.65,10.91 25.73,10.24 24.45,12.00 25.73,13.76 23.65,13.09 22.37,14.85 22.37,12.67" fill="#FFFFFF"/></svg>
+<svg width="36" height="24" viewBox="0 0 27 18" role="img" aria-label="Flag of Greece"><rect width="27" height="18" fill="#FFFFFF"/><rect y="0" width="27" height="2" fill="#0D5EAF"/><rect y="4" width="27" height="2" fill="#0D5EAF"/><rect y="8" width="27" height="2" fill="#0D5EAF"/><rect y="12" width="27" height="2" fill="#0D5EAF"/><rect y="16" width="27" height="2" fill="#0D5EAF"/><rect width="10" height="10" fill="#0D5EAF"/><rect x="4" width="2" height="10" fill="#FFFFFF"/><rect y="4" width="10" height="2" fill="#FFFFFF"/></svg>
+</div>
+</div>
+<img class="map" src="img/aegean-map.png" alt="" aria-hidden="true">
+</div>
+</div>
+</section>
+
+<section id="charter">
+<div class="wrap">
+<p class="eyebrow">Charter</p>
+<h2>Tenders, toys &amp; seasons.</h2>
+<div class="charter">
+<div>
+<div class="toy"><h3>Northstar Axis 3.8 tender</h3><p>A 3.8 m RIB with a 50 HP Mercury outboard.</p></div>
+<div class="toy"><h3>Two mahogany Acorn 15’ dinghies</h3><p>Purpose-built, clinker-planked mahogany construction for rowing or sailing.</p></div>
+</div>
+<div>
+<h3 style="margin-bottom:14px">Charter seasons</h3>
+<table>
+<thead><tr><th scope="col">Season</th><th scope="col">Months</th></tr></thead>
+<tbody>
+<tr><td>Low season</td><td>Late April – May, October</td></tr>
+<tr><td>Mid season</td><td>June, September</td></tr>
+<tr><td>High season</td><td>July – August</td></tr>
+</tbody>
+</table>
+<p class="note">Rates on request. Fuel, food and port fees are not included.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="wrap">
+<p class="eyebrow">Charter enquiries</p>
+<h2>Sail with Jazz JR.</h2>
+<p>[BROKER OR COMPANY NAME]</p>
+<p>[PHONE]</p>
+<p>[EMAIL]</p>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap"><b>Jazz JR</b><span>80 ft Hybrid Motorsailer</span><span>© 2026</span></div>
+</footer>
+
+<dialog class="lb" id="lb" aria-label="Photo viewer">
+<div class="lb-inner"><img id="lb-img" alt=""></div>
+<button class="x" type="button" aria-label="Close" id="lb-x">×</button>
+<button class="pv" type="button" aria-label="Previous photo" id="lb-pv">‹</button>
+<button class="nx" type="button" aria-label="Next photo" id="lb-nx">›</button>
+</dialog>
+
+<script>
+(function(){
+  var items=[].slice.call(document.querySelectorAll('.ph'));
+  var lb=document.getElementById('lb'),im=document.getElementById('lb-img'),cur=0;
+  function show(i){cur=(i+items.length)%items.length;var b=items[cur];im.src=b.getAttribute('data-full');im.alt=b.querySelector('img').alt;}
+  items.forEach(function(b,i){b.addEventListener('click',function(){show(i);lb.showModal();});});
+  document.getElementById('lb-x').addEventListener('click',function(){lb.close();});
+  document.getElementById('lb-pv').addEventListener('click',function(){show(cur-1);});
+  document.getElementById('lb-nx').addEventListener('click',function(){show(cur+1);});
+  lb.addEventListener('click',function(e){if(e.target===lb||e.target.classList.contains('lb-inner'))lb.close();});
+  lb.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
+  var v=document.getElementById('video');
+  v.querySelector('button').addEventListener('click',function(){
+    v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/RvvAQzhzqxM?autoplay=1&rel=0" title="Jazz JR film" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+  });
+})();
+</script>
+</body>
+</html>
